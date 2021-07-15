@@ -1,5 +1,3 @@
-# Release Notes
-
 [Minified builds](https://github.com/lob/lob-address-elements/tree/master/lib) map to the releases listed below.
 
 ### 2.0.0 (CURRENT / LATEST)
