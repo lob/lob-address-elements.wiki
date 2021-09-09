@@ -1,6 +1,17 @@
 [Minified builds](https://github.com/lob/lob-address-elements/tree/master/lib) map to the releases listed below.
 
-### 2.0.0 (CURRENT / LATEST)
+### 2.1.2 (CURRENT / LATEST)
+| Current Improvements |
+| :---          |
+| Updates global LobAddressElements instance manager to share event bus between instances |
+
+### 2.1.0
+| Current Improvements |
+| :---          |
+| Supports multiple forms on the page |
+| Adds ability to subscribe to AV events |
+
+### 2.0.0
 | Current Improvements |
 | :---          |
 | Implements form detection strategies to simplify script usage |
