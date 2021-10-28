@@ -1,18 +1,28 @@
 [Minified builds](https://github.com/lob/lob-address-elements/tree/master/lib) map to the releases listed below.
 
-### 2.1.2 (CURRENT / LATEST)
+### 2.1.4 (CURRENT / LATEST)
 | Current Improvements |
+| :---          |
+| Adds new parameter `autosubmit` to control form submission after verification |
+
+### 2.1.3
+| Release Notes |
+| :---          |
+| Fixes an issue where jquery traverse functions are not present in form detection |
+
+### 2.1.2
+| Release Notes |
 | :---          |
 | Updates global LobAddressElements instance manager to share event bus between instances |
 
 ### 2.1.0
-| Current Improvements |
+| Release Notes |
 | :---          |
 | Supports multiple forms on the page |
 | Adds ability to subscribe to AV events |
 
 ### 2.0.0
-| Current Improvements |
+| Release Notes |
 | :---          |
 | Implements form detection strategies to simplify script usage |
 | Adds support for international verifications |
